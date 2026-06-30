@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/bin/ffprobe -v error -select_streams v -show_entries stream=width,height -of csv=p=0 HighQuality.png)",
+      "Bash(sips -g hasAlpha HighQuality.png)",
+      "Bash(/opt/homebrew/bin/ffmpeg -y -i HighQuality.png -vf crop=700:650:193:235,colorkey=0xffffff:0.32:0.06,format=rgba assets/img/logo-icon.png)",
+      "Bash(/opt/homebrew/bin/ffmpeg -y -i HighQuality.png -vf crop=700:572:193:240,colorkey=0xffffff:0.32:0.06,format=rgba assets/img/logo-icon.png)"
+    ]
+  }
+}

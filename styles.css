@@ -51,6 +51,9 @@ section{position:relative}
   filter:drop-shadow(0 4px 10px rgba(0,0,0,.25));
   transition:transform .4s var(--ease);
 }
+.nav__logo--dark{display:none}
+.nav.is-stuck .nav__logo--light{display:none}
+.nav.is-stuck .nav__logo--dark{display:block;filter:none}
 .nav__brand:hover .nav__logo{transform:rotate(-6deg) scale(1.05)}
 .nav__name{
   font-family:'Fraunces',serif;font-weight:600;font-size:1.22rem;line-height:1;
@@ -237,7 +240,7 @@ section{position:relative}
   color:var(--cream);text-align:center;
 }
 .contact__inner{max-width:760px;margin:0 auto;display:flex;flex-direction:column;align-items:center}
-.contact__logo{width:84px;height:84px;object-fit:contain;margin-bottom:24px;filter:brightness(0) invert(1);opacity:.92}
+.contact__logo{width:120px;height:auto;object-fit:contain;margin-bottom:26px;opacity:.95}
 .contact .eyebrow{color:#cfe6a8}
 .contact .section__title{color:#fff}
 .contact__lead{color:rgba(247,241,230,.85)!important;text-align:center}
@@ -271,7 +274,7 @@ section{position:relative}
   text-align:center;padding:50px 22px 60px;display:flex;flex-direction:column;align-items:center;gap:10px;
 }
 .footer__brand{display:flex;align-items:center;gap:12px;margin-bottom:6px}
-.footer__brand img{width:40px;height:40px;object-fit:contain;filter:brightness(0) invert(1);opacity:.9}
+.footer__brand img{width:40px;height:40px;object-fit:contain;opacity:.92}
 .footer__brand span{font-family:'Fraunces',serif;font-size:1.3rem;color:#fff}
 .footer p{font-size:.9rem}
 .footer__copy{font-size:.8rem;opacity:.6}
