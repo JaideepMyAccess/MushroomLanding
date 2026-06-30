@@ -16,7 +16,8 @@ Then open **http://localhost:8765/**
 - `index.html` — the page
 - `styles.css` — styling
 - `script.js` — scroll-scrubbed hero + animations
-- `assets/frames/` — 112 image frames of your video (the hero scrubs through these as you scroll)
+- `assets/frames/` — 79 image frames of your video (the hero scrubs through these as you scroll;
+  the slow, zoomed middle stretch — frames 35–60 — is the key growth moment)
 - `assets/img/` — logos (icon, white versions, full logo)
 
 ## The hero (scroll-synced video)
